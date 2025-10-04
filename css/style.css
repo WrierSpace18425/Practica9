@@ -1,0 +1,64 @@
+/* FONDO GENERAL */
+body {
+  background-color: #0f0f0f;
+  color: #f1f1f1;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* HEADER */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url("../img/gaming.jpg") center/cover no-repeat;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.hero .content {
+  position: relative;
+  z-index: 1;
+}
+
+/* TITULOS */
+h2 {
+  color: #0dcaf0;
+  font-weight: bold;
+  border-bottom: 2px solid #0dcaf0;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+/* NAVBAR */
+.nav-link.active {
+  background-color: #0dcaf0 !important;
+  border-radius: 5px;
+}
+
+/* CARDS */
+.card-hover {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 20px rgba(0,0,0,0.5);
+}
+
+/* BOTONES */
+.btn:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+/* Forzar texto negro en las tarjetas */
+.card-body {
+  color: #000 !important;
+}
+
+.card-title {
+  color: #000 !important;
+  font-weight: bold;
+}

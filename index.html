@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videojuegos - Práctica 9</title>
+  <link rel="stylesheet" href="Bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="hero text-white text-center d-flex align-items-center justify-content-center">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="display-4 fw-bold">🎮 Bienvenido al Mundo de los Videojuegos</h1>
+      <p class="lead">Explora su historia, consolas y el futuro de esta industria.</p>
+      <a href="#historia" class="btn btn-warning btn-lg shadow">Comenzar</a>
+    </div>
+  </header>
+
+  <nav class="nav nav-pills flex-column flex-sm-row bg-dark p-2 sticky-top shadow">
+    <a class="flex-sm-fill text-sm-center nav-link text-white active" href="#inicio">Inicio</a>
+    <a class="flex-sm-fill text-sm-center nav-link text-white" href="#historia">Historia</a>
+    <a class="flex-sm-fill text-sm-center nav-link text-white" href="#consolas">Consolas</a>
+    <a class="flex-sm-fill text-sm-center nav-link text-white" href="#contacto">Contacto</a>
+  </nav>
+
+  <main class="container mt-5">
+
+    <section id="inicio" class="mb-5 text-center">
+      <h2>🌟 El Universo Gamer</h2>
+      <p>
+        Los videojuegos son mucho más que entretenimiento: son <strong>cultura, innovación y pasión</strong>.  
+        Desde los primeros arcades hasta los mundos abiertos en 4K, esta industria sigue creciendo.  
+      </p>
+      <img src="img/gaming.jpg" alt="Gaming" class="img-fluid rounded shadow-lg mt-3">
+    </section>
+
+    <section id="historia" class="mb-5">
+        <h2>📜 Historia de los Videojuegos</h2>
+            <p>Los <strong>videojuegos</strong> nacieron en los años 50 como simples experimentos académicos en grandes computadoras.En 1972, Atari lanzó <em>Pong</em>, el primer videojuego comercialmente exitoso, marcando el inicio de la industria. Durante los años 80 surgió la "edad dorada" de los videojuegos con las máquinas arcade y la llegada de consolas como el <strong>Nintendo Entertainment System (NES)</strong>, que popularizó personajes como Mario y Zelda.</p>
+            <p>En los 90, la competencia entre <em>Sega</em> y <em>Nintendo</em> trajo innovaciones como mejores gráficos y sonido. La llegada de <strong>PlayStation</strong> en 1994 revolucionó con el uso de discos compactos, y en el 2001, Microsoft entró al mercado con la <strong>Xbox</strong>.</p>
+            <p>Hoy en día, los videojuegos se han convertido en una industria multimillonaria, con experiencias realistas, realidad virtual, juegos en la nube y comunidades globales que comparten la misma pasión.</p>
+
+            <table class="table table-hover table-dark shadow">
+                <thead>
+                    <tr>
+                        <th>Año</th>
+                        <th>Evento</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1958</td><td>Se crea <em>Tennis for Two</em>, considerado uno de los primeros videojuegos.</td></tr>
+                    <tr><td>1972</td><td>Atari lanza <em>Pong</em>, iniciando la industria comercial.</td></tr>
+                    <tr><td>1985</td><td>Lanzamiento de <em>Super Mario Bros</em>, éxito mundial de Nintendo.</td></tr>
+                    <tr><td>1994</td><td>Sony lanza la primera <em>PlayStation</em>.</td></tr>
+                    <tr><td>2001</td><td>Microsoft entra al mercado con <em>Xbox</em>.</td></tr>
+                    <tr><td>2006</td><td>Se lanza la <em>Nintendo Wii</em>, con controles de movimiento.</td></tr>
+                    <tr><td>2020</td><td>Lanzamiento de <em>PlayStation 5</em> y <em>Xbox Series X</em>.</td></tr>
+                </tbody>
+            </table>
+    </section>
+
+    <section id="consolas" class="mb-5">
+      <h2 class="text-center mb-4">🕹️ Principales Consolas</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow-lg h-100 card-hover">
+            <img src="img/switch.jpg" class="card-img-top" alt="Nintendo Switch">
+            <div class="card-body">
+              <h5 class="card-title">Nintendo Switch</h5>
+              <p class="card-text">Consola híbrida que revolucionó el gaming portátil y de sobremesa.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="card shadow-lg h-100 card-hover">
+            <img src="img/ps5.jpg" class="card-img-top" alt="PlayStation 5">
+            <div class="card-body">
+              <h5 class="card-title">PlayStation 5</h5>
+              <p class="card-text">Potencia y diseño futurista para experiencias inmersivas.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="card shadow-lg h-100 card-hover">
+            <img src="img/xbox.jpg" class="card-img-top" alt="Xbox Series X">
+            <div class="card-body">
+              <h5 class="card-title">Xbox Series X</h5>
+              <p class="card-text">La consola más potente de Microsoft con Game Pass incluido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="mb-5">
+      <h2>📩 Contacto</h2>
+      <p>¿Quieres saber más sobre videojuegos? Escríbenos:</p>
+      <form class="shadow p-4 rounded bg-dark text-light">
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre">
+        </div>
+        <div class="mb-3">
+          <label for="correo" class="form-label">Correo</label>
+          <input type="email" class="form-control" id="correo" placeholder="ejemplo@email.com">
+        </div>
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensaje" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-warning w-100 fw-bold">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center p-4 mt-5">
+    <p>Práctica 9 - Tema: Videojuegos 🎮 | Universidad Autónoma de Chiapas</p>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
